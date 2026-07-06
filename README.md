@@ -74,8 +74,8 @@ Men faqat o‘qib qolmayman — amalda sinab ko‘raman. **100 ga yaqin Arduino 
 
 O‘z bilimlarimni baham ko‘rishni yaxshi ko‘raman. Mening kanalim va repolarimda robototexnika, dasturlash, foydali maslahatlar haqida kontent topasiz.
 
-- 💻 **GitHub**: [github](https://github.com/Kxorezm5)
-- ✍️ **Blog**: [Robotatexnika](https://github.com/Kxorezm5/Robotatexnika)
+- 💻 **GitHub**: [github](https://github.com/Xorazm5)
+- ✍️ **Blog**: [Robotatexnika](https://github.com/Xorazm5/Robotatexnika)
 
 ---
 
