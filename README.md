@@ -101,4 +101,3 @@ Men o‘zim yaratgan har bir robot orqali dunyoni biroz bo‘lsa-da yaxshiroq qi
   <strong>🚀 Kelajakni birga yaratamiz! 🚀</strong><br/>
   <sub>© 2026 Islombek Otanazarov. Barcha huquqlar himoyalangan.</sub>
 </div>
-```
